@@ -1,0 +1,27 @@
+# Local Python environments
+.venv/
+.freqtrade-venv/
+__pycache__/
+*.py[cod]
+
+# IDE/local machine state
+.idea/
+
+# Local secrets/config
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
+*token*
+user_data/config*.json
+
+# Freqtrade local runtime state
+user_data/**/*.sqlite
+user_data/**/*.sqlite-shm
+user_data/**/*.sqlite-wal
+user_data/**/*.sqlite-journal
+user_data/logs/
